@@ -8,7 +8,7 @@ I work at the intersection of economics and data. My training in economics gives
 
 - RAG (LangChain)
 - Agentic RAG (langGraph)
-- [Learning goal, e.g., advanced causal inference or deep learning]
+- LLM Based Projects
 
 ## 🧠 About Me
 
